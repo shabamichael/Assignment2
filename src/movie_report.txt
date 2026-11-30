@@ -1,0 +1,27 @@
+Name           Surname        MovieType   RefNumber      TotalForType
+--------------------------------------------------------------
+Sibusiso       Zulu           Animation   9021HJ118      R1044.00
+Lerato         Zulu           Animation   9037AC227      R1044.00
+Wacko          Venter         Action      134QY78        R1600.00
+Kabelo         Smith          Horror      9055IK445      R660.00
+Zanele         Sithole        Animation   9000TV990      R1044.00
+White          Sally          Action      7877PX09       R1600.00
+Sibusiso       Radebe         Action      9073GI663      R1600.00
+Sibusiso       Radebe         Action      9055SU445      R1600.00
+Rohan          Pillay         Action      9037QS227      R1600.00
+Zanele         Pillay         Animation   9082FH772      R1044.00
+Kabelo         Pillay         Horror      9037UW227      R660.00
+Nonhlanhla     Ndlela         Action      9019CE009      R1600.00
+Bongani        Ndlela         Animation   9073QS663      R1044.00
+Thando         Mthemu         Action      1267JJ67       R1600.00
+Lerato         Mthembu        Animation   9019MO009      R1044.00
+Nomsa          Motsepe        Horror      9091KM881      R660.00
+Thabo          Motsepe        Animation   9000DF990      R1044.00
+Zanele         Motsepe        Animation   9064RT554      R1044.00
+Themba         Mokoena        Action      9000NP990      R1600.00
+Kabelo         Mkhabela       Horror      9073WY663      R660.00
+Thandi         Mabena         Action      9010IK009      R1600.00
+Thabo          Mabena         Animation   9082PR772      R1044.00
+Sibusiso       Dube           Action      9091UW881      R1600.00
+Zinhle         Dlamini        Animation   9054EG445      R1044.00
+Jason          Black          Horror      9098AC881      R660.00

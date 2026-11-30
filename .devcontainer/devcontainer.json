@@ -1,0 +1,12 @@
+{
+  "name": "Assignment2 C++",
+  "image": "gcc:14",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ]
+    }
+  }
+}

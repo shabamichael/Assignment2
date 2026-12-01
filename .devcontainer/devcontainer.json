@@ -1,12 +1,23 @@
 {
   "name": "Assignment2 C++",
-  "image": "gcc:14",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "..",
+    "target": "builder"
+  },
+  "remoteUser": "root",
+  "mounts": [
+    "source=${localWorkspaceFolder}/.devcontainer/build,target=/build,type=bind,consistency=cached"
+  ],
+  "shutdownAction": "stopContainer",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/${localWorkspaceFolderBasename},type=bind,consistency=cached",
+  "image": "assignment2-devcontainer:latest",
   "features": {
     "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
       "moby": false
     }
   },
-  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/src",
   "customizations": {
     "vscode": {
       "extensions": [

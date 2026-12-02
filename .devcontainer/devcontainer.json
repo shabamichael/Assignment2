@@ -1,28 +1,37 @@
 {
-  "name": "Assignment2 C++",
+  "name": "Assignment2 C++ Dev",
   "build": {
     "dockerfile": "Dockerfile",
     "context": "..",
     "target": "builder"
   },
+  "image": "assignment2-cpp-dev:latest",
   "remoteUser": "root",
   "mounts": [
     "source=${localWorkspaceFolder}/.devcontainer/build,target=/build,type=bind,consistency=cached"
   ],
   "shutdownAction": "stopContainer",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/${localWorkspaceFolderBasename},type=bind,consistency=cached",
-  "image": "assignment2-devcontainer:latest",
   "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
     "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
       "moby": false
     }
   },
-  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/src",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
   "customizations": {
     "vscode": {
       "extensions": [
-        "ms-vscode.cpptools"
-      ]
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack",
+        "twxs.cmake",
+        "ms-vscode.cmake-tools",
+        "xaver.clang-format"
+      ],
+      "settings": {
+        "cmake.loadCompileCommands": true,
+        "cmake.options.statusBarVisibility": "compact"
+      }
     }
   }
 }
